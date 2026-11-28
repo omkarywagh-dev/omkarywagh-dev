@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Omkar👋
 
-<!--
-**omkarywagh-dev/omkarywagh-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Engineering student at Zeal College of Engineering and Research, Pune.
+I enjoy building for the web and I'm exploring machine learning.
 
-Here are some ideas to get you started:
+## Technical Skills
+- **Web:** HTML, CSS, JS
+- **Languages:** Java, Python, C, C++
+- **Interests:** Full-Stack Web Development, Software Development, Machine Learning
+- **Tools:** Git, GitHub,
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **CyberTrack AI**: web application that detects threats from Windows log files and generates a technical attack report
+
+## Contact
+omkarywagh@gmail.com
