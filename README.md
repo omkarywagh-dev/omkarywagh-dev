@@ -10,7 +10,7 @@ I enjoy building for the web and I'm exploring machine learning.
 - **Tools:** Git, GitHub,
 
 ## Projects
-- **CyberTrack AI**: web application that detects threats from Windows log files and generates a technical attack report
+- **CyberTrace AI**: web application that detects threats from Windows log files and generates a technical attack report
 
 ## Contact
 omkarywagh@gmail.com
